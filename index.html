@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LembraFit | Suplementos & Lembretes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 24px 16px;
+      text-align: center;
+      background: #020617;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    header p {
+      margin: 8px 0 0;
+      color: #9ca3af;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+      border: 1px solid #1f2937;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 160px;
+    }
+    .card .tag {
+      font-size: 0.8rem;
+      color: #a5b4fc;
+      margin-bottom: 4px;
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      margin: 0 0 8px;
+      color: #e5e7eb;
+    }
+    .card p {
+      margin: 0 0 16px;
+      font-size: 0.9rem;
+      color: #9ca3af;
+    }
+    .card a {
+      align-self: flex-start;
+      text-decoration: none;
+      background: #22c55e;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #022c22;
+      transition: background 0.15s, transform 0.1s;
+    }
+    .card a:hover {
+      background: #16a34a;
+      transform: translateY(-1px);
+    }
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 0.8rem;
+      color: #6b7280;
+      border-top: 1px solid #1f2937;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LembraFit 💪</h1>
+    <p>Seu assistente de lembretes & ofertas de suplementos.</p>
+  </header>
+
+  <main>
+    <h2>Escolha uma categoria</h2>
+    <p>Você também pode chegar aqui pelo WhatsApp. Clique em uma categoria para ver as ofertas mais recentes.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <div class="tag">🏋️‍♂️ Whey Protein</div>
+          <h2>Whey Protein</h2>
+          <p>Proteína para recuperação muscular, ganho de massa e praticidade no dia a dia.</p>
+        </div>
+        <a href="./ofertas.html?produto=whey">Ver ofertas de whey</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">💊 Creatina</div>
+          <h2>Creatina</h2>
+          <p>Mais força, explosão e performance nos treinos, com as marcas mais confiáveis.</p>
+        </div>
+        <a href="./ofertas.html?produto=creatina">Ver ofertas de creatina</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">⚡ Pré-treino</div>
+          <h2>Pré-treino</h2>
+          <p>Energia extra e foco para treinos intensos com fórmulas de qualidade.</p>
+        </div>
+        <a href="./ofertas.html?produto=pre-treino">Ver ofertas de pré-treino</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">🧴 Multivitamínicos</div>
+          <h2>Multivitamínicos</h2>
+          <p>Suporte completo para saúde, imunidade e bem-estar diário.</p>
+        </div>
+        <a href="./ofertas.html?produto=multivitaminico">Ver ofertas de multivitamínicos</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">📦 Outros suplementos</div>
+          <h2>Outros Suplementos</h2>
+          <p>Ômega 3, colágeno, termogênicos e muito mais para complementar sua rotina.</p>
+        </div>
+        <a href="./ofertas.html?produto=suplementos">Ver todas as ofertas</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>LembraFit · Este site pode conter links de afiliado.</p>
+  </footer>
+</body>
+</html>
